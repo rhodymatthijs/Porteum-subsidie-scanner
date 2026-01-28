@@ -419,6 +419,250 @@
             color: white;
         }
 
+        .action-btn.generate {
+            background: linear-gradient(135deg, var(--accent) 0%, #047857 100%);
+            color: white;
+            border: none;
+            font-weight: 600;
+        }
+
+        .action-btn.generate:hover {
+            background: linear-gradient(135deg, #047857 0%, #065f46 100%);
+            transform: translateY(-1px);
+        }
+
+        /* Modal Styles */
+        .modal-overlay {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.6);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+            padding: 1rem;
+            overflow-y: auto;
+        }
+
+        .modal-overlay.active {
+            display: flex;
+        }
+
+        .modal {
+            background: white;
+            border-radius: 16px;
+            max-width: 800px;
+            width: 100%;
+            max-height: 90vh;
+            overflow-y: auto;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+        }
+
+        .modal-header {
+            background: linear-gradient(135deg, var(--accent) 0%, #047857 100%);
+            color: white;
+            padding: 1.5rem 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .modal-header h2 {
+            font-size: 1.25rem;
+            font-weight: 600;
+        }
+
+        .modal-close {
+            background: rgba(255,255,255,0.2);
+            border: none;
+            color: white;
+            width: 36px;
+            height: 36px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.25rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: background 0.2s;
+        }
+
+        .modal-close:hover {
+            background: rgba(255,255,255,0.3);
+        }
+
+        .modal-body {
+            padding: 2rem;
+        }
+
+        .modal-section {
+            margin-bottom: 1.5rem;
+        }
+
+        .modal-section h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .form-group {
+            margin-bottom: 1rem;
+        }
+
+        .form-group label {
+            display: block;
+            font-weight: 500;
+            margin-bottom: 0.5rem;
+            color: var(--text-dark);
+            font-size: 0.9rem;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 2px solid var(--border);
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 0.95rem;
+            transition: border-color 0.2s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--accent);
+        }
+
+        .form-group textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1rem;
+        }
+
+        @media (max-width: 600px) {
+            .form-row {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .modal-actions {
+            display: flex;
+            gap: 1rem;
+            padding: 1.5rem 2rem;
+            background: var(--bg-light);
+            border-top: 1px solid var(--border);
+            position: sticky;
+            bottom: 0;
+        }
+
+        .modal-actions button {
+            flex: 1;
+            padding: 0.875rem 1.5rem;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.2s;
+            font-size: 0.95rem;
+        }
+
+        .btn-generate {
+            background: linear-gradient(135deg, var(--accent) 0%, #047857 100%);
+            color: white;
+            border: none;
+        }
+
+        .btn-generate:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 4px 12px rgba(5, 150, 105, 0.3);
+        }
+
+        .btn-cancel {
+            background: white;
+            color: var(--text-dark);
+            border: 2px solid var(--border);
+        }
+
+        .btn-cancel:hover {
+            background: var(--bg-light);
+        }
+
+        /* Generated Document Styles */
+        .generated-document {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 2rem;
+            font-size: 0.9rem;
+            line-height: 1.7;
+            max-height: 500px;
+            overflow-y: auto;
+        }
+
+        .generated-document h1 {
+            font-size: 1.25rem;
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .generated-document h2 {
+            font-size: 1rem;
+            color: var(--accent);
+            margin: 1.5rem 0 0.75rem;
+            padding-bottom: 0.25rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .generated-document p {
+            margin-bottom: 0.75rem;
+        }
+
+        .generated-document ul {
+            margin: 0.5rem 0 0.75rem 1.5rem;
+        }
+
+        .generated-document li {
+            margin-bottom: 0.25rem;
+        }
+
+        .generated-document .meta-info {
+            background: var(--bg-light);
+            padding: 1rem;
+            border-radius: 6px;
+            margin-bottom: 1.5rem;
+        }
+
+        .generated-document .meta-info p {
+            margin-bottom: 0.25rem;
+        }
+
+        .document-actions {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1.5rem;
+            padding-top: 1rem;
+            border-top: 1px solid var(--border);
+        }
+
         .loading-state {
             text-align: center;
             padding: 3rem;
@@ -607,6 +851,97 @@
             </svg>
             <h3>Geen subsidies gevonden</h3>
             <p>Probeer andere zoekfilters</p>
+        </div>
+    </div>
+
+    <!-- Aanvraag Generator Modal -->
+    <div class="modal-overlay" id="aanvraagModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>✨ Subsidieaanvraag Genereren</h2>
+                <button class="modal-close" onclick="closeAanvraagModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modalBody">
+                <!-- Stap 1: Invulformulier -->
+                <div id="formStep">
+                    <div class="modal-section">
+                        <h3>📋 Subsidie-informatie</h3>
+                        <div class="form-group">
+                            <label>Geselecteerde subsidie</label>
+                            <input type="text" id="selectedSubsidie" readonly style="background: var(--bg-light);">
+                        </div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3>🏫 School & Project</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Voor welke school?</label>
+                                <select id="schoolKeuze">
+                                    <option value="lyceum">Porteum Lyceum (HAVO/VWO)</option>
+                                    <option value="college">Porteum College (VMBO)</option>
+                                    <option value="beide">Beide scholen</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Aantal betrokken leerlingen (schatting)</label>
+                                <input type="number" id="aantalLeerlingen" placeholder="bijv. 150" value="150">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Projecttitel (kort en krachtig)</label>
+                            <input type="text" id="projectTitel" placeholder="bijv. 'Digitale Vaardigheden voor de Toekomst'">
+                        </div>
+                        <div class="form-group">
+                            <label>Beschrijf kort het projectidee (wat wil je bereiken?)</label>
+                            <textarea id="projectIdee" placeholder="Beschrijf in 2-3 zinnen wat je wilt doen en welk probleem je oplost..."></textarea>
+                        </div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3>📅 Planning</h3>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>Gewenste startdatum</label>
+                                <input type="month" id="startDatum" value="2026-02">
+                            </div>
+                            <div class="form-group">
+                                <label>Looptijd project</label>
+                                <select id="looptijd">
+                                    <option value="6">6 maanden</option>
+                                    <option value="12" selected>1 jaar</option>
+                                    <option value="24">2 jaar</option>
+                                    <option value="36">3 jaar</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="modal-section">
+                        <h3>💰 Budget (optioneel)</h3>
+                        <div class="form-group">
+                            <label>Geschat aanvraagbedrag</label>
+                            <input type="text" id="aanvraagBedrag" placeholder="bijv. €50.000">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Stap 2: Gegenereerd document -->
+                <div id="resultStep" style="display: none;">
+                    <div class="generated-document" id="generatedDocument">
+                        <!-- Document wordt hier gegenereerd -->
+                    </div>
+                    <div class="document-actions">
+                        <button class="action-btn primary" onclick="copyDocument()">📋 Kopieer naar klembord</button>
+                        <button class="action-btn secondary" onclick="downloadDocument()">💾 Download als tekst</button>
+                        <button class="action-btn secondary" onclick="backToForm()">← Terug naar formulier</button>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-actions" id="formActions">
+                <button class="btn-cancel" onclick="closeAanvraagModal()">Annuleren</button>
+                <button class="btn-generate" onclick="generateAanvraag()">✨ Genereer Concept Aanvraag</button>
+            </div>
         </div>
     </div>
 
@@ -973,6 +1308,9 @@
                         </a>
                         <button class="action-btn secondary" onclick="exportSubsidie('${subsidie.titel.replace(/'/g, "\\'")}')">
                             📋 Exporteer details
+                        </button>
+                        <button class="action-btn generate" onclick="openAanvraagGenerator('${subsidie.titel.replace(/'/g, "\\'")}')">
+                            ✨ Genereer Aanvraag
                         </button>
                     </div>
                     <div style="margin-top: 0.75rem; font-size: 0.75rem; color: var(--text-muted);">
@@ -1489,6 +1827,309 @@
 
         // Store live results globally for export
         window.liveResults = [];
+
+        // ==========================================
+        // AANVRAAG GENERATOR FUNCTIES
+        // ==========================================
+
+        let currentSubsidie = null;
+        let generatedText = '';
+
+        // Porteum school data
+        const porteumData = {
+            lyceum: {
+                naam: "Porteum Lyceum",
+                type: "HAVO/VWO",
+                brin: "[BRIN nummer invullen]",
+                adres: "[Adres Porteum Lyceum]",
+                plaats: "[Plaats]",
+                schoolplan: "Niet-meer-maar-beter",
+                visie: "Porteum Lyceum streeft naar kwalitatief hoogwaardig onderwijs waarbij niet de kwantiteit maar de kwaliteit van het onderwijs centraal staat. Het motto 'Niet-meer-maar-beter' drukt uit dat we focussen op diepgaand leren, persoonlijke ontwikkeling en excellentie.",
+                doelgroep: "HAVO en VWO leerlingen",
+                kenmerken: ["Breed vakkenaanbod", "Academische voorbereiding", "Persoonlijke begeleiding", "Internationale oriëntatie"]
+            },
+            college: {
+                naam: "Porteum College",
+                type: "VMBO",
+                brin: "[BRIN nummer invullen]",
+                adres: "[Adres Porteum College]",
+                plaats: "[Plaats]",
+                schoolplan: "Van Vaarplan naar praktijk",
+                visie: "Porteum College bereidt leerlingen optimaal voor op hun vervolgopleiding en de arbeidsmarkt. Met het motto 'Van Vaarplan naar praktijk' verbinden we theorie aan praktische vaardigheden en beroepsgerichte competenties.",
+                doelgroep: "VMBO leerlingen (basis, kader, gemengd, theoretisch)",
+                kenmerken: ["Praktijkgericht onderwijs", "Sterke LOB", "Samenwerking met bedrijfsleven", "Doorlopende leerlijnen naar MBO"]
+            }
+        };
+
+        function openAanvraagGenerator(titel) {
+            // Zoek de subsidie
+            currentSubsidie = [...subsidieDatabase, ...window.liveResults || []].find(s => s.titel === titel);
+            if (!currentSubsidie) {
+                alert('Subsidie niet gevonden');
+                return;
+            }
+
+            // Vul het formulier
+            document.getElementById('selectedSubsidie').value = currentSubsidie.titel;
+
+            // Bepaal suggestie voor school op basis van subsidie
+            const beschrijving = (currentSubsidie.titel + ' ' + currentSubsidie.beschrijving).toLowerCase();
+            if (beschrijving.includes('vmbo') || beschrijving.includes('beroeps')) {
+                document.getElementById('schoolKeuze').value = 'college';
+            } else if (beschrijving.includes('havo') || beschrijving.includes('vwo')) {
+                document.getElementById('schoolKeuze').value = 'lyceum';
+            } else {
+                document.getElementById('schoolKeuze').value = 'beide';
+            }
+
+            // Genereer suggestie voor projecttitel
+            document.getElementById('projectTitel').value = '';
+            document.getElementById('projectIdee').value = '';
+            document.getElementById('aanvraagBedrag').value = currentSubsidie.bedrag || '';
+
+            // Reset view
+            document.getElementById('formStep').style.display = 'block';
+            document.getElementById('resultStep').style.display = 'none';
+            document.getElementById('formActions').style.display = 'flex';
+
+            // Toon modal
+            document.getElementById('aanvraagModal').classList.add('active');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAanvraagModal() {
+            document.getElementById('aanvraagModal').classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        function generateAanvraag() {
+            // Verzamel form data
+            const schoolKeuze = document.getElementById('schoolKeuze').value;
+            const aantalLeerlingen = document.getElementById('aantalLeerlingen').value || '150';
+            const projectTitel = document.getElementById('projectTitel').value || `Project ${currentSubsidie.titel}`;
+            const projectIdee = document.getElementById('projectIdee').value || 'Het project richt zich op het verbeteren van het onderwijsaanbod en de leerresultaten van onze leerlingen.';
+            const startDatum = document.getElementById('startDatum').value || '2026-02';
+            const looptijd = document.getElementById('looptijd').value || '12';
+            const aanvraagBedrag = document.getElementById('aanvraagBedrag').value || currentSubsidie.bedrag || 'Nader te bepalen';
+
+            // Bepaal school(en)
+            let scholen = [];
+            if (schoolKeuze === 'lyceum') scholen = [porteumData.lyceum];
+            else if (schoolKeuze === 'college') scholen = [porteumData.college];
+            else scholen = [porteumData.lyceum, porteumData.college];
+
+            const schoolNamen = scholen.map(s => s.naam).join(' en ');
+            const schoolTypes = scholen.map(s => s.type).join(' en ');
+            const visies = scholen.map(s => `"${s.schoolplan}"`).join(' en ');
+
+            // Bereken einddatum
+            const startParts = startDatum.split('-');
+            const startDate = new Date(parseInt(startParts[0]), parseInt(startParts[1]) - 1, 1);
+            const endDate = new Date(startDate);
+            endDate.setMonth(endDate.getMonth() + parseInt(looptijd));
+            const eindDatum = endDate.toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+            const startDatumFormatted = startDate.toLocaleDateString('nl-NL', { month: 'long', year: 'numeric' });
+
+            // Genereer het document
+            const document = `
+<h1>CONCEPT SUBSIDIEAANVRAAG</h1>
+<h2>${currentSubsidie.titel}</h2>
+
+<div class="meta-info">
+<p><strong>Aanvrager:</strong> ${schoolNamen}</p>
+<p><strong>Onderwijstype:</strong> ${schoolTypes}</p>
+<p><strong>Projecttitel:</strong> ${projectTitel}</p>
+<p><strong>Aanvraagbedrag:</strong> ${aanvraagBedrag}</p>
+<p><strong>Looptijd:</strong> ${startDatumFormatted} - ${eindDatum} (${looptijd} maanden)</p>
+<p><strong>Subsidieverstrekker:</strong> ${currentSubsidie.verstrekker || currentSubsidie.bron}</p>
+</div>
+
+<h2>1. ORGANISATIEGEGEVENS</h2>
+${scholen.map(school => `
+<p><strong>${school.naam}</strong></p>
+<ul>
+<li>Onderwijstype: ${school.type}</li>
+<li>BRIN-nummer: ${school.brin}</li>
+<li>Adres: ${school.adres}</li>
+<li>Plaats: ${school.plaats}</li>
+</ul>
+`).join('')}
+
+<h2>2. SAMENVATTING PROJECT</h2>
+<p><strong>Projecttitel:</strong> ${projectTitel}</p>
+<p><strong>Kern van het project:</strong></p>
+<p>${projectIdee}</p>
+<p>Dit project sluit direct aan bij de schoolplannen van Porteum: ${visies}. Met dit project willen we circa ${aantalLeerlingen} leerlingen bereiken en een duurzame verbetering realiseren in ons onderwijsaanbod.</p>
+
+<h2>3. AANLEIDING EN PROBLEEMANALYSE</h2>
+<p>De aanleiding voor dit project komt voort uit de strategische ambities zoals vastgelegd in onze schoolplannen 2025-2029. ${scholen.map(s => `Bij ${s.naam} staat het motto "${s.schoolplan}" centraal.`).join(' ')} We zien de volgende uitdagingen waar dit project een antwoord op biedt:</p>
+<ul>
+<li>De behoefte aan versterking van ons onderwijsaanbod op het gebied van ${currentSubsidie.titel.toLowerCase().includes('digitaal') || currentSubsidie.titel.toLowerCase().includes('ict') ? 'digitale vaardigheden' : currentSubsidie.titel.toLowerCase().includes('basisvaardig') ? 'basisvaardigheden (taal, rekenen, burgerschap)' : 'onderwijskwaliteit'}</li>
+<li>De wens om leerlingen beter voor te bereiden op hun toekomst</li>
+<li>De ambitie om als school te blijven innoveren en ontwikkelen</li>
+</ul>
+
+<h2>4. DOELSTELLINGEN</h2>
+<p><strong>Hoofddoelstelling:</strong></p>
+<p>Het realiseren van ${projectTitel} waarmee we ${aantalLeerlingen} leerlingen structureel betere onderwijskansen bieden.</p>
+
+<p><strong>Subdoelstellingen (SMART geformuleerd):</strong></p>
+<ul>
+<li><strong>Specifiek:</strong> [Beschrijf concrete, meetbare resultaten die je wilt behalen]</li>
+<li><strong>Meetbaar:</strong> Minimaal ${aantalLeerlingen} leerlingen profiteren direct van het project</li>
+<li><strong>Acceptabel:</strong> Het project wordt gedragen door directie, docenten en ouders</li>
+<li><strong>Realistisch:</strong> De doelen zijn haalbaar binnen de looptijd van ${looptijd} maanden</li>
+<li><strong>Tijdgebonden:</strong> Projectperiode van ${startDatumFormatted} tot ${eindDatum}</li>
+</ul>
+
+<h2>5. DOELGROEP EN BEREIK</h2>
+<p><strong>Primaire doelgroep:</strong></p>
+<ul>
+<li>Leerlingen van ${schoolNamen} (${schoolTypes})</li>
+<li>Geschat aantal direct bereikte leerlingen: ${aantalLeerlingen}</li>
+</ul>
+
+<p><strong>Secundaire doelgroep:</strong></p>
+<ul>
+<li>Docenten die professionalisering ontvangen</li>
+<li>Ouders/verzorgers die betrokken worden bij het project</li>
+</ul>
+
+<h2>6. ACTIVITEITENPLAN</h2>
+<p><strong>Fase 1: Voorbereiding (maand 1-2)</strong></p>
+<ul>
+<li>Samenstellen projectteam en verdeling verantwoordelijkheden</li>
+<li>Gedetailleerde uitwerking projectplan</li>
+<li>Inkoop/aanschaf benodigde materialen of diensten</li>
+<li>Communicatie naar betrokkenen (docenten, leerlingen, ouders)</li>
+</ul>
+
+<p><strong>Fase 2: Uitvoering (maand 3-${parseInt(looptijd)-2})</strong></p>
+<ul>
+<li>Start van de projectactiviteiten met leerlingen</li>
+<li>Professionalisering van betrokken docenten</li>
+<li>Tussentijdse monitoring en bijsturing waar nodig</li>
+<li>Documentatie van resultaten en ervaringen</li>
+</ul>
+
+<p><strong>Fase 3: Afronding en borging (maand ${parseInt(looptijd)-1}-${looptijd})</strong></p>
+<ul>
+<li>Evaluatie van bereikte resultaten</li>
+<li>Borging in reguliere onderwijspraktijk</li>
+<li>Eindrapportage en verantwoording</li>
+<li>Kennisdeling met andere scholen</li>
+</ul>
+
+<h2>7. AANSLUITING BIJ SCHOOLPLAN</h2>
+${scholen.map(school => `
+<p><strong>${school.naam} - "${school.schoolplan}"</strong></p>
+<p>${school.visie}</p>
+<p>Dit project sluit aan bij de volgende speerpunten uit ons schoolplan:</p>
+<ul>
+${school.kenmerken.map(k => `<li>${k}</li>`).join('')}
+</ul>
+`).join('')}
+
+<h2>8. GLOBALE BEGROTING</h2>
+<p><strong>Totaal aangevraagd bedrag:</strong> ${aanvraagBedrag}</p>
+
+<p><strong>Indicatieve kostenverdeling:</strong></p>
+<ul>
+<li>Personeel/uren projectteam: [XX%]</li>
+<li>Materialen/middelen: [XX%]</li>
+<li>Externe expertise/training: [XX%]</li>
+<li>Communicatie en kennisdeling: [XX%]</li>
+<li>Overig/onvoorzien: [5-10%]</li>
+</ul>
+
+<p><em>NB: Een gedetailleerde begroting wordt bijgevoegd bij de definitieve aanvraag.</em></p>
+
+<h2>9. VERWACHTE RESULTATEN EN EVALUATIE</h2>
+<p><strong>Beoogde resultaten:</strong></p>
+<ul>
+<li>${aantalLeerlingen} leerlingen hebben geprofiteerd van het project</li>
+<li>Docenten zijn geprofessionaliseerd op het projectthema</li>
+<li>Duurzame verankering in het curriculum/de schoolpraktijk</li>
+<li>Meetbare verbetering in [specifieke indicatoren]</li>
+</ul>
+
+<p><strong>Evaluatiemethode:</strong></p>
+<ul>
+<li>Nulmeting bij start project</li>
+<li>Tussentijdse evaluaties met projectteam</li>
+<li>Eindmeting en vergelijking met nulmeting</li>
+<li>Tevredenheidsonderzoek onder leerlingen en docenten</li>
+</ul>
+
+<h2>10. CHECKLIST BIJLAGEN</h2>
+<p><em>Controleer welke bijlagen vereist zijn voor deze specifieke subsidie:</em></p>
+<ul>
+<li>☐ Ingevuld aanvraagformulier subsidieverstrekker</li>
+<li>☐ Gedetailleerde projectbegroting</li>
+<li>☐ Uittreksel KvK / inschrijving onderwijsinstelling</li>
+<li>☐ Ondertekende samenwerkingsverklaring (indien van toepassing)</li>
+<li>☐ Schoolplan 2025-2029</li>
+<li>☐ Jaarrekening/financieel overzicht</li>
+<li>☐ De-minimisverklaring (indien van toepassing)</li>
+</ul>
+
+<hr>
+<p><em>Dit is een concept-aanvraag gegenereerd door de Porteum Subsidie Scanner. Pas de tekst aan waar nodig en controleer de specifieke eisen van de subsidieregeling via: <a href="${currentSubsidie.url}" target="_blank">${currentSubsidie.url}</a></em></p>
+`;
+
+            generatedText = document.replace(/<[^>]*>/g, '').replace(/\n\n+/g, '\n\n').trim();
+
+            // Toon het resultaat
+            document.getElementById('generatedDocument').innerHTML = document;
+            document.getElementById('formStep').style.display = 'none';
+            document.getElementById('resultStep').style.display = 'block';
+            document.getElementById('formActions').style.display = 'none';
+        }
+
+        function copyDocument() {
+            // Maak plain text versie
+            const docEl = document.getElementById('generatedDocument');
+            const plainText = docEl.innerText;
+
+            navigator.clipboard.writeText(plainText).then(() => {
+                alert('Concept-aanvraag gekopieerd naar klembord!');
+            });
+        }
+
+        function downloadDocument() {
+            const docEl = document.getElementById('generatedDocument');
+            const plainText = docEl.innerText;
+
+            const blob = new Blob([plainText], { type: 'text/plain;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Concept-aanvraag-${currentSubsidie.titel.replace(/[^a-zA-Z0-9]/g, '-').substring(0, 50)}.txt`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function backToForm() {
+            document.getElementById('formStep').style.display = 'block';
+            document.getElementById('resultStep').style.display = 'none';
+            document.getElementById('formActions').style.display = 'flex';
+        }
+
+        // Sluit modal met Escape toets
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                closeAanvraagModal();
+            }
+        });
+
+        // Sluit modal bij klikken buiten modal
+        document.getElementById('aanvraagModal').addEventListener('click', (e) => {
+            if (e.target.id === 'aanvraagModal') {
+                closeAanvraagModal();
+            }
+        });
     </script>
 </body>
 </html>
